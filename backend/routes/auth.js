@@ -74,8 +74,8 @@ router.post("/login", async (req, res) => {
     console.log(error);
 
     res.status(500).json({
-      error: "Login failed",
-    });
+  message: "Login failed",
+});
   }
 });
 

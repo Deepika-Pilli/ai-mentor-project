@@ -17,7 +17,7 @@ function Register() {
   const registerUser = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/auth/register",
+        "https://ai-mentor-backend-luax.onrender.com/api/auth/register",
         {
           method: "POST",
           headers: {
@@ -94,11 +94,13 @@ const styles = {
   },
 
   input: {
-    padding: "14px",
-    borderRadius: "10px",
-    border: "none",
-    outline: "none",
-  },
+  padding: "14px",
+  borderRadius: "10px",
+  border: "none",
+  outline: "none",
+  color: "white",
+  backgroundColor: "#1e293b",
+},
 
   button: {
     padding: "14px",

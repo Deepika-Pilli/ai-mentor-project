@@ -9,7 +9,7 @@ function ChatHistory() {
         const email = localStorage.getItem("email");
 
         const response = await fetch(
-          `http://localhost:5000/chat-history/${email}`
+          `https://ai-mentor-backend-luax.onrender.com/chat-history/${email}`
         );
 
         const data = await response.json();

@@ -30,7 +30,7 @@ function Home() {
         const email = localStorage.getItem("email");
 
         const response = await fetch(
-          `http://localhost:5000/chat-history/${email}`
+          `https://ai-mentor-backend-luax.onrender.com/chat-history/${email}`
         );
 
         const data = await response.json();
@@ -65,7 +65,7 @@ function Home() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5000/chat", {
+      const response = await fetch("https://ai-mentor-backend-luax.onrender.com/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -85,7 +85,7 @@ function Home() {
       setChat((prev) => [...prev, botMessage]);
 
       // Save User Message
-      await fetch("http://localhost:5000/chat-history/save", {
+      await fetch("https://ai-mentor-backend-luax.onrender.com/chat-history/save", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -100,7 +100,7 @@ function Home() {
       });
 
       // Save Bot Message
-      await fetch("http://localhost:5000/chat-history/save", {
+      await fetch("https://ai-mentor-backend-luax.onrender.com/chat-history/save", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -192,7 +192,7 @@ function Home() {
     onClick={async () => {
       try {
         await fetch(
-          `http://localhost:5000/chat-history/${msg.chatId}`,
+          `https://ai-mentor-backend-luax.onrender.com/chat-history/${msg.chatId}`,
           {
             method: "DELETE",
           }
