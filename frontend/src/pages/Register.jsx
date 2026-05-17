@@ -1,6 +1,8 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 function Register() {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -69,6 +71,15 @@ function Register() {
         <button onClick={registerUser} style={styles.button}>
           Register
         </button>
+        <p style={{ color: "white", textAlign: "center" }}>
+  Already have an account?{" "}
+  <span
+    onClick={() => navigate("/login")}
+    style={{ color: "#3b82f6", cursor: "pointer" }}
+  >
+    Login
+  </span>
+</p>
       </div>
     </div>
   );

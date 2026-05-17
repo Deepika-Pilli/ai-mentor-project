@@ -71,6 +71,25 @@ function Login() {
         <button onClick={loginUser} style={styles.button}>
           Login
         </button>
+        <p style={{ color: "white", textAlign: "center" }}>
+  Don't have an account?{" "}
+  <span
+    onClick={() => navigate("/register")}
+    style={{ color: "#3b82f6", cursor: "pointer" }}
+  >
+    Register
+  </span>
+</p>
+<p
+  onClick={() => navigate("/forgot-password")}
+  style={{
+    color: "#3b82f6",
+    cursor: "pointer",
+    textAlign: "center",
+  }}
+>
+  Forgot Password?
+</p>
       </div>
     </div>
   );
